@@ -1,0 +1,6 @@
+# Too large for GitHub (255 MB) - raw memory of mspaint.exe; the rendered drawing is kept in work/lab1/
+Assignment_2/work/lab1/2424.dmp
+# Links to the MemLabs memory images on the examiner's machine (about 1 GB each, not part of the submission)
+Assignment_2/work/lab*/MemoryDump_Lab*.raw
+# Working copies are identical to demo/Evidence (same SHA-256); recreate with: cp demo/Evidence/audio_* demo/Evidence/video_* demo/Working/
+Assignment_3/demo/Working/
